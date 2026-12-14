@@ -1,4 +1,6 @@
 // Breakout paper bot with a trailing stop, for the pump.fun replay.
+// Coordinator revision: trailing stop, not a fixed target — the runners
+// that pay for a session are exactly the ones a fixed target cuts short.
 //
 // The coins that pay for a whole session are the ones that break to a new
 // high on expanding volume and keep going. This bot buys only that moment:
